@@ -1,6 +1,6 @@
 ## Secret Santa Name Generator
 
-I have a big family, so we like to do a Secret Santa gift exchange at Christmas. There are many services out there to help you generate names, but I decided to create my own using Ruby. It will generate a list of names and email each participant their name. In this way, the list is secret to everyone, even the one generating the list. 
+I have a big family, so we like to do a Secret Santa gift exchange at Christmas. There are many services out there to help you generate names, but I decided to create my own using Ruby. It will generate a list of names and email each participant the name of the person they will be buying for. In this way, the list is secret to everyone, even the one generating the list.
 
 If you want to try out this script as intended, begin by cloning this repository.
 
@@ -20,7 +20,7 @@ Once done, your .env file should look something like this:
 
 Once set up, you can run the name generator with the following command:
 
-    $ ruby santa.rb    
+    $ ruby santa.rb
 
 ### Hints and tips
 
